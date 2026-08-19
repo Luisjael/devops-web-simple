@@ -1,0 +1,25 @@
+{
+  "name": "devops-web-simple",
+  "version": "1.0.0",
+  "description": "Aplicacion web simple con pipeline DevOps completo",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "jest --coverage",
+    "lint": "eslint src tests --ext .js"
+  },
+  "keywords": ["devops", "cicd", "docker"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7",
+    "sqlite": "^5.1.1",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "eslint": "^8.57.0"
+  }
+}

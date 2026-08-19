@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevOps Web Simple</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Lista de Tareas</h1>
+    <p class="subtitle">Aplicación web simple — Proyecto DevOps</p>
+
+    <form id="form-tarea">
+      <input type="text" id="input-titulo" placeholder="Nueva tarea..." required />
+      <button type="submit">Agregar</button>
+    </form>
+
+    <ul id="lista-tareas"></ul>
+
+    <footer>
+      <span id="status-indicator">●</span>
+      <span id="status-text">Verificando estado del servidor...</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
